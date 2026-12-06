@@ -7,21 +7,32 @@ For students, it serves as a practical example of a web application which can be
 
 ## Open in GitHub Codespaces
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/leandrolerena/feusi-microblogger-py)
+A codespace runs the project in your browser, so you don't have to install anything.
 
-A codespace runs the project in your browser, so you don't have to install anything. After you click the badge,
-wait until the setup in the terminal has finished (it installs Poetry and all dependencies), then run
+**For the course, open a codespace on your group's fork:** open the fork on GitHub and click the green "Code"
+button → "Codespaces" → "Create codespace on main". Group members who did not fork the project first accept the
+collaborator invitation, then do the same on the group's fork.
 
-```bash
-poetry run app
-```
+1. Wait until the setup in the terminal has finished (it installs Poetry and all dependencies).
+   `poetry: command not found` means it isn't done yet.
+2. Choose "Trust" when VS Code asks whether you trust the authors of the files.
+3. Start the app with `poetry run app`.
+4. Open the "Ports" tab and click the globe icon next to "Microblogger app" (port 8501).
 
-To open the app, click "Open in Browser" in the notification that appears, or go to the "Ports" tab and click
-the globe icon next to "Microblogger app" (port 8501).
 Pylint, Pytest and Black work in the codespace's terminal with the same commands as below.
 
-If you forked the project, open your fork on GitHub and click the green "Code" button → "Codespaces" →
-"Create codespace on main". It works the same way.
+To try the project without forking (you cannot push there):
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/leandrolerena/feusi-microblogger-py)
+
+### Working as a group
+
+- Each person opens their own codespace on the shared fork; the free quota counts per person.
+- Work on your own branch and run `git pull` before you start.
+- Commit and push before you stop. A codespace stops after 30 minutes without activity and is deleted after
+  30 days; work you have not pushed is lost.
+- When you open a pull request, set "base repository" to your group's fork, not `leandrolerena/…`.
+- Reopen your existing codespace at https://github.com/codespaces instead of creating a new one, and stop it
+  after class.
 
 ## Open the application
 
