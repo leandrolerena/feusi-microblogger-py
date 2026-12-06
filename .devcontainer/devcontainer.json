@@ -1,18 +1,26 @@
 {
   "name": "Microblogger",
   "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:4": {
+      "moby": false
+    }
+  },
   "containerEnv": {
     "POETRY_VIRTUALENVS_IN_PROJECT": "true"
   },
   "postCreateCommand": {
     "streamlit-config": "mkdir -p ~/.streamlit && cp .devcontainer/streamlit-config.toml ~/.streamlit/config.toml",
-    "poetry": "pipx install 'poetry>=2,<3' && poetry install"
+    "poetry": "pipx install 'poetry>=2,<3' && poetry install --with dev"
   },
   "forwardPorts": [8501],
   "portsAttributes": {
     "8501": {
       "label": "Microblogger app",
       "onAutoForward": "openBrowser"
+    },
+    "80": {
+      "label": "Microblogger in Docker"
     }
   },
   "customizations": {
