@@ -28,8 +28,8 @@ To try the project without forking (you cannot push there):
 
 - Each person opens their own codespace on the shared fork; the free quota counts per person.
 - Work on your own branch and run `git pull` before you start.
-- Commit and push before you stop. A codespace stops after 30 minutes without activity and is deleted after
-  30 days; work you have not pushed is lost.
+- Commit and push before you stop. A codespace stops after 30 minutes without activity and is deleted
+  30 days after it stopped; work you have not pushed is lost.
 - When you open a pull request, set "base repository" to your group's fork, not `leandrolerena/…`.
 - Reopen your existing codespace at https://github.com/codespaces instead of creating a new one, and stop it
   after class.
