@@ -13,9 +13,9 @@ A codespace runs the project in your browser, so you don't have to install anyth
 button → "Codespaces" → "Create codespace on main". Group members who did not fork the project first accept the
 collaborator invitation, then do the same on the group's fork.
 
-1. Wait until the setup in the terminal has finished (it installs Poetry and all dependencies).
+1. Choose "Trust" when VS Code asks whether you trust the authors of the files.
+2. Wait until the setup in the terminal has finished (it installs Poetry and all dependencies).
    `poetry: command not found` means it isn't done yet.
-2. Choose "Trust" when VS Code asks whether you trust the authors of the files.
 3. Start the app with `poetry run app`.
 4. Open the "Ports" tab and click the globe icon next to "Microblogger app" (port 8501).
 
@@ -27,14 +27,14 @@ To try the project without forking (you cannot push there):
 ### Working as a group
 
 - Each person opens their own codespace on the shared fork; the free quota counts per person.
-- Work on your own branch and run `git pull` before you start.
+- Before you start, update `main` (`git switch main`, `git pull`) and create your own branch from it.
 - Commit and push before you stop. A codespace stops after 30 minutes without activity and is deleted
   30 days after it stopped; work you have not pushed is lost.
 - When you open a pull request, set "base repository" to your group's fork, not `leandrolerena/…`.
 - Reopen your existing codespace at https://github.com/codespaces instead of creating a new one, and stop it
   after class.
 
-## Open the application
+## Work locally instead (optional)
 
 Open a Terminal or PowerShell window and execute the following command.
 
