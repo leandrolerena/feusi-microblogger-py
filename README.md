@@ -5,6 +5,23 @@ It is built using Python and Streamlit, with an in-memory data store for simplic
 
 For students, it serves as a practical example of a web application which can be extended with more features like user authentication, message deletion, and more.
 
+## Open in GitHub Codespaces
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/leandrolerena/feusi-microblogger-py)
+
+A codespace runs the project in your browser, so you don't have to install anything. After you click the badge,
+wait until the setup in the terminal has finished (it installs Poetry and all dependencies), then run
+
+```bash
+poetry run app
+```
+
+The app opens in a new browser tab. You can also find it in the "Ports" tab under "Microblogger app" (port 8501).
+Pylint, Pytest and Black work in the codespace's terminal with the same commands as below.
+
+If you forked the project, open your fork on GitHub and click the green "Code" button → "Codespaces" →
+"Create codespace on main". It works the same way.
+
 ## Open the application
 
 Open a Terminal or PowerShell window and execute the following command.
