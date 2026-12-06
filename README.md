@@ -16,7 +16,8 @@ wait until the setup in the terminal has finished (it installs Poetry and all de
 poetry run app
 ```
 
-The app opens in a new browser tab. You can also find it in the "Ports" tab under "Microblogger app" (port 8501).
+To open the app, click "Open in Browser" in the notification that appears, or go to the "Ports" tab and click
+the globe icon next to "Microblogger app" (port 8501).
 Pylint, Pytest and Black work in the codespace's terminal with the same commands as below.
 
 If you forked the project, open your fork on GitHub and click the green "Code" button → "Codespaces" →
