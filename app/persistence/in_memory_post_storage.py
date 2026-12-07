@@ -5,7 +5,7 @@ from .post_storage import PostStorage
 
 class InMemoryPostStorage(PostStorage):
     """
-    lass to manage posts in a thread-safe manner.
+    Class to manage posts in a thread-safe manner.
     """
     def __init__(self):
         self._posts: list[Post] = []
