@@ -20,4 +20,5 @@ class InMemoryPostStorage(PostStorage):
             return self._posts.copy()
 
     def clear(self):
-        self._posts.clear()
+        with self._posts_lock:
+            self._posts.clear()
