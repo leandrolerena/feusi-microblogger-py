@@ -9,7 +9,7 @@ class Post:
     Post model representing a post in the application.
     It contains the content of the post, the user who created it, and a timestamp.
     """
-
+    title: str
     content: str
     user: User
     timestamp: datetime = field(default_factory=datetime.now)
@@ -20,7 +20,7 @@ class Post:
         This method is called whenever a Post object is printed or converted to a string.
         e.g. print(post) or str(post).
         """
-        return f"{self.timestamp.strftime('%Y-%m-%d %H:%M:%S')}: {self.content} (by {self.user})"
+        return f"{self.title}: {self.content} (by {self.user}) at {self.timestamp.strftime('%Y-%m-%d %H:%M:%S')}"
 
     def is_valid(self) -> bool:
         """
