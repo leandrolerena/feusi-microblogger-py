@@ -19,6 +19,10 @@ collaborator invitation, then do the same on the group's fork.
 3. Start the app with `poetry run app`.
 4. Open the "Ports" tab and click the globe icon next to "Microblogger app" (port 8501).
 
+Instead of step 3 you can open "Run and Debug" in the side bar, choose "Microblogger app" and click the green
+arrow. The app then runs with the debugger, so it stops at breakpoints you set in the code. "Tests (pytest)"
+runs the tests the same way.
+
 Pylint, Pytest and Black work in the codespace's terminal with the same commands as below.
 
 To try the project without forking (you cannot push there):
