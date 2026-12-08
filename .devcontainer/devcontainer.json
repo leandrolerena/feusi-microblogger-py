@@ -9,6 +9,9 @@
   "containerEnv": {
     "POETRY_VIRTUALENVS_IN_PROJECT": "true"
   },
+  "remoteEnv": {
+    "PATH": "${containerWorkspaceFolder}/.venv/bin:${containerEnv:PATH}"
+  },
   "postCreateCommand": "pipx install 'poetry>=2,<3' && poetry install --with dev",
   "forwardPorts": [8501],
   "portsAttributes": {

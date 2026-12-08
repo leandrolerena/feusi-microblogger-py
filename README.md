@@ -23,7 +23,8 @@ Instead of step 3 you can open "Run and Debug" in the side bar, choose "Microblo
 arrow. The app then runs with the debugger, so it stops at breakpoints you set in the code. "Tests (pytest)"
 runs the tests the same way.
 
-Pylint, Pytest and Black work in the codespace's terminal with the same commands as below.
+Pylint, Pytest and Black work in the codespace's terminal with the same commands as below; there the short forms
+`pytest`, `pylint ./app` and `black ./app` work too.
 
 To try the project without forking (you cannot push there):
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/leandrolerena/feusi-microblogger-py)
