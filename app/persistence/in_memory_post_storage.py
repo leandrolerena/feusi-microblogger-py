@@ -7,6 +7,7 @@ class InMemoryPostStorage(PostStorage):
     """
     Class to manage posts in a thread-safe manner.
     """
+
     def __init__(self):
         self._posts: list[Post] = []
         self._posts_lock = threading.Lock()
